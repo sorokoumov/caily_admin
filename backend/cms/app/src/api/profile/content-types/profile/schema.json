@@ -1,0 +1,112 @@
+{
+  "kind": "collectionType",
+  "collectionName": "profiles",
+  "info": {
+    "singularName": "profile",
+    "pluralName": "profiles",
+    "displayName": "profile"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "unique": true
+    },
+    "numericId": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 10,
+      "unique": true
+    },
+    "aiAnalysisTextRequestsUsed": {
+      "type": "integer",
+      "min": 0,
+      "default": 0,
+      "private": true
+    },
+    "aiAnalysisPhotosUsed": {
+      "type": "integer",
+      "min": 0,
+      "default": 0,
+      "private": true
+    },
+    "aiAnalysisQuotaResetAt": {
+      "type": "datetime",
+      "private": true
+    },
+    "avatar": {
+      "type": "component",
+      "component": "avatar.avatar",
+      "repeatable": false
+    },
+    "nutrition_plan": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::macro.macro"
+    },
+    "tracked_nutrients": {
+      "type": "json"
+    },
+    "activity_records": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::activity-record.activity-record",
+      "mappedBy": "profile"
+    },
+    "water_records": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::water-record.water-record",
+      "mappedBy": "profile"
+    },
+    "weight_records": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::weight-record.weight-record",
+      "mappedBy": "profile"
+    },
+    "gender": {
+      "type": "enumeration",
+      "enum": ["male", "female"]
+    },
+    "age": {
+      "type": "integer",
+      "min": 0
+    },
+    "heightUnit": {
+      "type": "enumeration",
+      "enum": ["cm", "ft"]
+    },
+    "weightUnit": {
+      "type": "enumeration",
+      "enum": ["kg", "lbs"]
+    },
+    "goal": {
+      "type": "enumeration",
+      "enum": ["lose-weight", "maintain-weight", "establish-diet", "gain-muscle-mass"]
+    },
+    "startWeightKg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "meals": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::meal.meal",
+      "mappedBy": "profile"
+    },
+    "expert": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::expert.expert",
+      "inversedBy": "profiles"
+    },
+    "waterGoalMl": {
+      "type": "integer",
+      "min": 0
+    }
+  }
+}

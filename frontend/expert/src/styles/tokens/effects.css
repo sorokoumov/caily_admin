@@ -1,0 +1,43 @@
+/* Caily — Spacing, radii, shadows
+   Radii in the file are large & soft; cards ~24-30px, controls fully rounded. */
+
+:root {
+  /* ---- Spacing (8pt base) ---- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* ---- Radii ---- */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 20px;   /* small cards / inputs */
+  --radius-xl: 24px;
+  --radius-2xl: 30px;  /* primary cards */
+  --radius-3xl: 40px;  /* large containers */
+  --radius-pill: 999px;
+  --radius-full: 9999px;
+
+  /* ---- Shadows (warm, soft, no harsh edges) ---- */
+  --shadow-card: 0px 0px 40px 0px rgba(35, 26, 11, 0.12);
+  --shadow-sm: 0px 2px 10px 0px rgba(35, 26, 11, 0.08);
+  --shadow-pop: 0px 8px 30px 0px rgba(35, 26, 11, 0.16);
+  --shadow-float: 0px 12px 40px -6px rgba(17, 18, 20, 0.22);
+
+  /* ---- Motion ---- */
+  --ease-standard: cubic-bezier(0.22, 0.61, 0.36, 1); /* @kind other */
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);   /* @kind other */
+  --dur-fast: 140ms;  /* @kind other */
+  --dur-base: 220ms;  /* @kind other */
+  --dur-slow: 360ms;  /* @kind other */
+
+  /* ---- Layout ---- */
+  --app-width: 390px;  /* @kind spacing */
+  --app-pad: 20px;     /* @kind spacing */
+}

@@ -1,0 +1,40 @@
+/* Caily — Typography tokens
+   Brand typeface is Inter (the file uses Inter Regular→Bold throughout).
+   Display headings are set very heavy (700/800) and tight. */
+
+:root {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--font-sans);
+
+  /* Weights */
+  --fw-regular: 400;   /* @kind font */
+  --fw-medium: 500;    /* @kind font */
+  --fw-semibold: 600;  /* @kind font */
+  --fw-bold: 700;      /* @kind font */
+  --fw-extrabold: 800; /* @kind font */
+
+  /* Type scale (px) — mobile-app first */
+  --fs-display-xl: 56px; /* marketing hero */
+  --fs-display-lg: 42px; /* screen titles "Weight has updated" */
+  --fs-display-md: 34px;
+  --fs-title-lg: 28px;
+  --fs-title-md: 22px;   /* section heads "Statistics" */
+  --fs-stat: 40px;       /* big numbers "600", "44%" */
+  --fs-body-lg: 18px;
+  --fs-body: 16px;
+  --fs-body-sm: 14px;
+  --fs-caption: 13px;
+  --fs-micro: 11px;
+
+  /* Line heights */
+  --lh-tight: 1.05;   /* @kind other */
+  --lh-snug: 1.2;     /* @kind other */
+  --lh-normal: 1.4;   /* @kind other */
+  --lh-relaxed: 1.55; /* @kind other */
+
+  /* Letter spacing */
+  --ls-display: -0.02em; /* @kind other */
+  --ls-tight: -0.01em;   /* @kind other */
+  --ls-normal: 0;        /* @kind other */
+}

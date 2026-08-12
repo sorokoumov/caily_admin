@@ -1,0 +1,230 @@
+.auth {
+  align-items: center;
+  background: var(--surface-page);
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 32px;
+}
+
+.auth__card {
+  background: var(--surface-card);
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--shadow-card);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 1080px;
+  overflow: hidden;
+  width: 100%;
+}
+
+/* Left form column */
+.auth__form-col {
+  padding: 48px;
+}
+
+.auth__brand {
+  display: inline-block;
+  margin-bottom: 28px;
+}
+
+.auth__logo {
+  font-size: var(--fs-title-md);
+  font-weight: var(--fw-extrabold);
+  letter-spacing: var(--ls-tight);
+}
+
+.auth__title {
+  font-size: var(--fs-display-md);
+  font-weight: var(--fw-extrabold);
+  letter-spacing: var(--ls-display);
+}
+
+.auth__subtitle {
+  color: var(--text-secondary);
+  font-size: var(--fs-body);
+  line-height: 1.5;
+  margin: 10px 0 24px;
+  max-width: 380px;
+}
+
+.auth__toggle {
+  background: var(--surface-inset);
+  border-radius: var(--radius-lg);
+  display: grid;
+  gap: 4px;
+  grid-template-columns: 1fr 1fr;
+  margin-bottom: 20px;
+  padding: 4px;
+}
+
+.auth__toggle-item {
+  background: transparent;
+  border: none;
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  font-size: var(--fs-body-sm);
+  font-weight: var(--fw-semibold);
+  padding: 11px;
+}
+
+.auth__toggle-item--active {
+  background: var(--surface-card);
+  box-shadow: var(--shadow-sm);
+  color: var(--text-primary);
+}
+
+/* Discreet demo entry — muted text link under the form. */
+.auth__demo-btn {
+  align-self: center;
+  background: none;
+  border: none;
+  color: var(--text-tertiary);
+  cursor: pointer;
+  font-size: var(--fs-caption);
+  font-weight: var(--fw-medium);
+  margin-top: 20px;
+  padding: 6px 10px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.auth__demo-btn:hover {
+  color: var(--text-secondary);
+}
+
+.auth__form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.auth__field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.auth__label {
+  font-size: var(--fs-body-sm);
+  font-weight: var(--fw-bold);
+}
+
+.auth__optional {
+  color: var(--text-tertiary);
+  font-weight: var(--fw-regular);
+}
+
+.auth__input {
+  background: var(--surface-card);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  font-size: var(--fs-body);
+  padding: 13px 15px;
+  width: 100%;
+}
+
+.auth__input:focus {
+  border-color: var(--ink);
+  outline: none;
+}
+
+.auth__hint {
+  color: var(--text-tertiary);
+  font-size: var(--fs-caption);
+  line-height: 1.45;
+}
+
+.auth__error {
+  background: rgba(228, 67, 49, 0.1);
+  border-radius: var(--radius-md);
+  color: var(--red-500);
+  font-size: var(--fs-body-sm);
+  padding: 10px 12px;
+}
+
+.auth__submit {
+  background: var(--ink);
+  border: none;
+  border-radius: var(--radius-lg);
+  color: var(--white);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-bold);
+  margin-top: 4px;
+  padding: 15px;
+  width: 100%;
+}
+
+.auth__submit:disabled {
+  opacity: 0.6;
+}
+
+/* Right benefits column */
+.auth__benefits-col {
+  background: linear-gradient(160deg, var(--green-500) 0%, var(--green-300) 55%, var(--green-50) 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 48px;
+}
+
+.auth__benefits-title {
+  color: var(--ink);
+  font-size: var(--fs-title-md);
+  font-weight: var(--fw-extrabold);
+  margin-bottom: 24px;
+}
+
+.auth__benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.auth__benefit {
+  align-items: center;
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  gap: 14px;
+  padding: 18px 20px;
+}
+
+.auth__benefit-icon {
+  align-items: center;
+  background: var(--surface-inset);
+  border-radius: 50%;
+  display: flex;
+  flex: none;
+  font-size: 16px;
+  height: 34px;
+  justify-content: center;
+  width: 34px;
+}
+
+.auth__benefit-text {
+  font-size: var(--fs-body);
+  font-weight: var(--fw-semibold);
+  line-height: 1.4;
+}
+
+@media (max-width: 820px) {
+  .auth {
+    padding: 0;
+  }
+
+  .auth__card {
+    border-radius: 0;
+    grid-template-columns: 1fr;
+    min-height: 100vh;
+  }
+
+  .auth__form-col {
+    padding: 32px 24px;
+  }
+
+  .auth__benefits-col {
+    padding: 32px 24px;
+  }
+}

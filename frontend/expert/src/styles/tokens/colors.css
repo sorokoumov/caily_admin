@@ -1,0 +1,70 @@
+/* Caily — Color tokens
+   Extracted from "Caily body routine tracker x Atls.fig".
+   Base palette + semantic aliases. */
+
+:root {
+  /* ---- Base neutrals ---- */
+  --ink: rgb(17, 18, 20);        /* primary text & dark buttons */
+  --black: rgb(0, 0, 0);
+  --white: rgb(255, 255, 255);
+
+  --gray-50:  rgb(252, 252, 254);
+  --gray-100: rgb(247, 246, 246); /* page / inset surface */
+  --gray-150: rgb(238, 238, 238); /* secondary surface, chips */
+  --gray-200: rgb(222, 222, 222);
+  --gray-300: rgb(217, 217, 217);
+  --gray-400: rgb(174, 174, 178);
+  --gray-500: rgb(156, 153, 161); /* secondary text */
+  --gray-600: rgb(138, 138, 142);
+  --gray-700: rgb(102, 102, 102);
+
+  /* ---- Brand green ---- */
+  --green-500: rgb(100, 197, 103); /* primary brand green */
+  --green-600: rgb(62, 187, 111);  /* success badge fill */
+  --green-300: rgb(122, 205, 125); /* fiber / soft green */
+  --green-50:  rgb(232, 248, 233);
+
+  /* ---- Macro nutrients ---- */
+  --macro-protein: rgb(248, 157, 85);  /* orange */
+  --macro-fat:     rgb(247, 207, 70);  /* yellow */
+  --macro-carb:    rgb(155, 128, 104); /* brown  */
+  --macro-fiber:   rgb(122, 205, 125); /* green  */
+  --macro-sugar:   rgb(177, 105, 240); /* purple */
+
+  /* ---- Accents ---- */
+  --coral: rgb(240, 105, 128);     /* weight chart line */
+  --red-500: rgb(228, 67, 49);     /* destructive / weight markers */
+  --blue-500: rgb(73, 158, 207);   /* info / links */
+  --blue-300: rgb(174, 217, 255);  /* water fill */
+  --blue-50:  rgb(245, 251, 255);  /* water card base */
+  --teal-400: rgb(122, 205, 179);
+
+  /* ---- Hero gradient (onboarding / marketing) ---- */
+  --hero-green-top: rgb(124, 196, 128);
+  --hero-green-mid: rgb(186, 224, 188);
+  --hero-green-bot: rgb(255, 255, 255);
+
+  /* ---- Semantic aliases ---- */
+  --text-primary:   var(--ink);
+  --text-secondary: var(--gray-500);
+  --text-tertiary:  var(--gray-400);
+  --text-inverse:   var(--white);
+  --text-link:      var(--blue-500);
+  --text-positive:  var(--green-600);
+  --text-negative:  var(--red-500);
+
+  --surface-page:    var(--gray-100);
+  --surface-card:    var(--white);
+  --surface-inset:   var(--gray-150);
+  --surface-brand:   var(--ink);
+  --surface-success: var(--green-600);
+
+  --border-subtle:  rgba(17, 18, 20, 0.08);
+  --border-default: rgba(17, 18, 20, 0.12);
+  --border-strong:  rgba(17, 18, 20, 0.2);
+  --border-focus:   var(--macro-protein);
+
+  --icon-default:  var(--ink);
+  --icon-muted:    var(--gray-500);
+  --icon-inverse:  var(--white);
+}

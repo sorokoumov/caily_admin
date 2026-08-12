@@ -1,0 +1,452 @@
+/* Партнёрская программа — ported from the "Область эксперта" design.
+   Uses the shared color tokens (colors.css), so it stays in sync with the
+   rest of the cabinet. */
+
+/* The cabinet's page background is --gray-100, which is also the design's card
+   surface. The design draws these cards on a white working area, so the page
+   itself becomes the white sheet — otherwise the cards vanish into the page. */
+.pp {
+  background: var(--surface-card);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+  padding: 26px 30px 40px;
+}
+
+.pp__section-title {
+  font-size: 16px;
+  font-weight: 800;
+  margin: 0 2px 12px;
+}
+
+.pp__top {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 16px;
+  align-items: start;
+  margin-bottom: 12px;
+}
+
+/* ---- Мой код ---- */
+.pp-code {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: var(--gray-100);
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.pp-code__help {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: var(--gray-200);
+  color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: help;
+}
+
+.pp-code__head {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 8px;
+  padding-right: 30px;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.pp-code__head svg {
+  display: block;
+  color: var(--green-600);
+}
+
+.pp-code__desc {
+  margin: 0 0 14px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.45;
+  flex: 1;
+}
+
+.pp-code__box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: var(--white);
+  border-radius: 14px;
+  padding: 10px 10px 10px 16px;
+}
+
+.pp-code__box--editing {
+  padding: 6px 6px 6px 16px;
+}
+
+.pp-code__value {
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.pp-code__input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.pp-code__actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+}
+
+.pp-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  border: none;
+  cursor: pointer;
+  background: var(--gray-100);
+  color: var(--ink);
+}
+
+.pp-icon-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.pp-icon-btn--dark {
+  background: var(--ink);
+  color: var(--white);
+}
+
+.pp-icon-btn--copied {
+  color: var(--green-600);
+}
+
+.pp-code__error {
+  margin: 10px 2px 0;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--red-500);
+}
+
+/* ---- Заработок ---- */
+.pp-earn {
+  background: var(--gray-100);
+  border-radius: 20px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.pp-earn__label {
+  font-size: 13px;
+  color: var(--text-secondary);
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.pp-earn__amount {
+  font-size: 26px;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.pp-earn__amount span {
+  font-size: 15px;
+  color: var(--text-secondary);
+}
+
+.pp-earn__btn {
+  width: 100%;
+  margin-top: auto;
+  background: var(--gray-150);
+  color: var(--ink);
+  border: none;
+  border-radius: 999px;
+  padding: 11px 22px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.pp-earn__success {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  background: var(--green-50);
+  border-radius: 14px;
+  padding: 11px 14px;
+  font-size: 13px;
+  color: var(--green-600);
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.pp-earn__success svg {
+  flex: none;
+}
+
+/* ---- Кто пришёл по моим кодам ---- */
+.pp-refs-title {
+  font-size: 16px;
+  font-weight: 800;
+  margin: 26px 2px 12px;
+}
+
+.pp-filters {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.pp-filter {
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 9px 15px;
+  border-radius: 999px;
+  background: var(--gray-100);
+  color: var(--ink);
+}
+
+.pp-filter--active {
+  background: var(--ink);
+  color: var(--white);
+}
+
+.pp-table {
+  background: var(--gray-100);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.pp-table__head,
+.pp-table__row {
+  display: grid;
+  grid-template-columns: 2fr 1.2fr 1.3fr 0.9fr 1.2fr 1fr;
+  gap: 10px;
+  padding: 12px 18px;
+}
+
+.pp-table__head {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+}
+
+.pp-table__row {
+  align-items: center;
+  padding: 11px 18px;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 13.5px;
+}
+
+.pp-table__name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.pp-table__name span {
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pp-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  flex: none;
+  border-radius: 999px;
+  background: var(--gray-150);
+  color: var(--gray-600);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.pp-tag {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 999px;
+  padding: 3px 10px;
+}
+
+.pp-table__code {
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  font-size: 12.5px;
+}
+
+.pp-table__period {
+  color: var(--text-secondary);
+}
+
+.pp-table__reward {
+  font-weight: 700;
+}
+
+.pp-empty {
+  padding: 26px 18px;
+  font-size: 13.5px;
+  color: var(--text-secondary);
+}
+
+/* ---- Модалка «Вывести деньги» ---- */
+.pp-modal__overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(17, 18, 20, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.pp-modal {
+  background: var(--white);
+  border-radius: 24px;
+  padding: 28px;
+  width: 100%;
+  max-width: 420px;
+}
+
+.pp-modal__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 4px;
+}
+
+.pp-modal__head h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.pp-modal__close {
+  width: 32px;
+  height: 32px;
+  flex: none;
+  border-radius: 999px;
+  background: var(--gray-100);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink);
+}
+
+.pp-modal__desc {
+  margin: 0 0 18px;
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.pp-modal__label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.pp-modal__input {
+  width: 100%;
+  box-sizing: border-box;
+  background: var(--gray-100);
+  border: none;
+  outline: none;
+  border-radius: 14px;
+  padding: 13px 16px;
+  font-size: 14.5px;
+  font-family: inherit;
+  margin-bottom: 14px;
+}
+
+.pp-modal__input:last-of-type {
+  margin-bottom: 20px;
+}
+
+.pp-modal__error {
+  margin: 0 0 14px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--red-500);
+}
+
+.pp-modal__submit {
+  width: 100%;
+  background: var(--ink);
+  color: var(--white);
+  border: none;
+  border-radius: 999px;
+  padding: 14px;
+  font-size: 14.5px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.pp-modal__submit:disabled {
+  background: var(--gray-150);
+  color: var(--text-tertiary);
+  cursor: default;
+}
+
+@media (max-width: 720px) {
+  .pp__top {
+    grid-template-columns: 1fr;
+  }
+
+  .pp-table__head {
+    display: none;
+  }
+
+  .pp-table__row {
+    grid-template-columns: 1fr auto;
+    row-gap: 4px;
+  }
+
+  .pp-table__code,
+  .pp-table__period {
+    display: none;
+  }
+}

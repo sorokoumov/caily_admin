@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_avatar_avatars",
+  "info": {
+    "displayName": "avatar"
+  },
+  "options": {},
+  "attributes": {
+    "type": {
+      "type": "enumeration",
+      "required": true,
+      "enum": ["preset", "url"]
+    },
+    "preset": {
+      "type": "integer",
+      "min": 1,
+      "max": 6
+    },
+    "url": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

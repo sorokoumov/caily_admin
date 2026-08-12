@@ -1,0 +1,195 @@
+{
+  "kind": "collectionType",
+  "collectionName": "macros",
+  "info": {
+    "singularName": "macro",
+    "pluralName": "macros",
+    "displayName": "macro"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "calories": {
+      "type": "integer",
+      "min": 0
+    },
+    "carbohydrates": {
+      "type": "integer",
+      "min": 0
+    },
+    "fats": {
+      "type": "integer",
+      "min": 0
+    },
+    "proteins": {
+      "type": "integer",
+      "min": 0
+    },
+    "sugar": {
+      "type": "integer",
+      "min": 0
+    },
+    "fiber": {
+      "type": "integer",
+      "min": 0
+    },
+    "water": {
+      "type": "integer",
+      "min": 0
+    },
+    "protein_g": {
+      "type": "decimal",
+      "min": 0
+    },
+    "fat_g": {
+      "type": "decimal",
+      "min": 0
+    },
+    "saturated_fat_g": {
+      "type": "decimal",
+      "min": 0
+    },
+    "trans_fat_g": {
+      "type": "decimal",
+      "min": 0
+    },
+    "carbohydrates_g": {
+      "type": "decimal",
+      "min": 0
+    },
+    "sugar_g": {
+      "type": "decimal",
+      "min": 0
+    },
+    "added_sugar_g": {
+      "type": "decimal",
+      "min": 0
+    },
+    "fiber_g": {
+      "type": "decimal",
+      "min": 0
+    },
+    "cholesterol_mg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "omega_3_g": {
+      "type": "decimal",
+      "min": 0
+    },
+    "omega_6_g": {
+      "type": "decimal",
+      "min": 0
+    },
+    "sodium_mg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "potassium_mg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "calcium_mg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "magnesium_mg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "phosphorus_mg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "iron_mg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "zinc_mg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "copper_mg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "manganese_mg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "selenium_mcg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "iodine_mcg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "vitamin_a_mcg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "vitamin_c_mg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "vitamin_d_mcg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "vitamin_e_mg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "vitamin_k_mcg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "vitamin_b1_mg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "vitamin_b2_mg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "vitamin_b3_mg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "vitamin_b5_mg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "vitamin_b6_mg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "vitamin_b7_mcg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "vitamin_b9_mcg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "vitamin_b12_mcg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "choline_mg": {
+      "type": "decimal",
+      "min": 0
+    },
+    "water_ml": {
+      "type": "decimal",
+      "min": 0
+    },
+    "caffeine_mg": {
+      "type": "decimal",
+      "min": 0
+    }
+  }
+}

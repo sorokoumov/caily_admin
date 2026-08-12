@@ -1,0 +1,360 @@
+/* Caily — Webfont: Inter (brand typeface).
+   Loaded from Google Fonts CDN. If you need offline binaries, drop the
+   .woff2 files into tokens/ and replace the @import with @font-face rules. */
+/* cyrillic-ext */
+/* cyrillic */
+/* greek-ext */
+/* greek */
+/* vietnamese */
+/* latin-ext */
+/* latin */
+/* cyrillic-ext */
+/* cyrillic */
+/* greek-ext */
+/* greek */
+/* vietnamese */
+/* latin-ext */
+/* latin */
+/* cyrillic-ext */
+/* cyrillic */
+/* greek-ext */
+/* greek */
+/* vietnamese */
+/* latin-ext */
+/* latin */
+/* cyrillic-ext */
+/* cyrillic */
+/* greek-ext */
+/* greek */
+/* vietnamese */
+/* latin-ext */
+/* latin */
+/* cyrillic-ext */
+/* cyrillic */
+/* greek-ext */
+/* greek */
+/* vietnamese */
+/* latin-ext */
+/* latin */
+/* Caily — Color tokens
+   Extracted from "Caily body routine tracker x Atls.fig".
+   Base palette + semantic aliases. */
+:root {
+  /* ---- Base neutrals ---- */
+  --ink: rgb(17, 18, 20);        /* primary text & dark buttons */
+  --black: rgb(0, 0, 0);
+  --white: rgb(255, 255, 255);
+  --gray-50:  rgb(252, 252, 254);
+  --gray-100: rgb(247, 246, 246); /* page / inset surface */
+  --gray-150: rgb(238, 238, 238); /* secondary surface, chips */
+  --gray-200: rgb(222, 222, 222);
+  --gray-300: rgb(217, 217, 217);
+  --gray-400: rgb(174, 174, 178);
+  --gray-500: rgb(156, 153, 161); /* secondary text */
+  --gray-600: rgb(138, 138, 142);
+  --gray-700: rgb(102, 102, 102);
+  /* ---- Brand green ---- */
+  --green-500: rgb(100, 197, 103); /* primary brand green */
+  --green-600: rgb(62, 187, 111);  /* success badge fill */
+  --green-300: rgb(122, 205, 125); /* fiber / soft green */
+  --green-50:  rgb(232, 248, 233);
+  /* ---- Macro nutrients ---- */
+  --macro-protein: rgb(248, 157, 85);  /* orange */
+  --macro-fat:     rgb(247, 207, 70);  /* yellow */
+  --macro-carb:    rgb(155, 128, 104); /* brown  */
+  --macro-fiber:   rgb(122, 205, 125); /* green  */
+  --macro-sugar:   rgb(177, 105, 240); /* purple */
+  /* ---- Accents ---- */
+  --coral: rgb(240, 105, 128);     /* weight chart line */
+  --red-500: rgb(228, 67, 49);     /* destructive / weight markers */
+  --blue-500: rgb(73, 158, 207);   /* info / links */
+  --blue-300: rgb(174, 217, 255);  /* water fill */
+  --blue-50:  rgb(245, 251, 255);  /* water card base */
+  --teal-400: rgb(122, 205, 179);
+  /* ---- Hero gradient (onboarding / marketing) ---- */
+  --hero-green-top: rgb(124, 196, 128);
+  --hero-green-mid: rgb(186, 224, 188);
+  --hero-green-bot: rgb(255, 255, 255);
+  /* ---- Semantic aliases ---- */
+  --text-primary:   var(--ink);
+  --text-secondary: var(--gray-500);
+  --text-tertiary:  var(--gray-400);
+  --text-inverse:   var(--white);
+  --text-link:      var(--blue-500);
+  --text-positive:  var(--green-600);
+  --text-negative:  var(--red-500);
+  --surface-page:    var(--gray-100);
+  --surface-card:    var(--white);
+  --surface-inset:   var(--gray-150);
+  --surface-brand:   var(--ink);
+  --surface-success: var(--green-600);
+  --border-subtle:  rgba(17, 18, 20, 0.08);
+  --border-default: rgba(17, 18, 20, 0.12);
+  --border-strong:  rgba(17, 18, 20, 0.2);
+  --border-focus:   var(--macro-protein);
+  --icon-default:  var(--ink);
+  --icon-muted:    var(--gray-500);
+  --icon-inverse:  var(--white);
+}
+/* Caily — Typography tokens
+   Brand typeface is Inter (the file uses Inter Regular→Bold throughout).
+   Display headings are set very heavy (700/800) and tight. */
+:root {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--font-sans);
+  /* Weights */
+  --fw-regular: 400;   /* @kind font */
+  --fw-medium: 500;    /* @kind font */
+  --fw-semibold: 600;  /* @kind font */
+  --fw-bold: 700;      /* @kind font */
+  --fw-extrabold: 800; /* @kind font */
+  /* Type scale (px) — mobile-app first */
+  --fs-display-xl: 56px; /* marketing hero */
+  --fs-display-lg: 42px; /* screen titles "Weight has updated" */
+  --fs-display-md: 34px;
+  --fs-title-lg: 28px;
+  --fs-title-md: 22px;   /* section heads "Statistics" */
+  --fs-stat: 40px;       /* big numbers "600", "44%" */
+  --fs-body-lg: 18px;
+  --fs-body: 16px;
+  --fs-body-sm: 14px;
+  --fs-caption: 13px;
+  --fs-micro: 11px;
+  /* Line heights */
+  --lh-tight: 1.05;   /* @kind other */
+  --lh-snug: 1.2;     /* @kind other */
+  --lh-normal: 1.4;   /* @kind other */
+  --lh-relaxed: 1.55; /* @kind other */
+  /* Letter spacing */
+  --ls-display: -0.02em; /* @kind other */
+  --ls-tight: -0.01em;   /* @kind other */
+  --ls-normal: 0;        /* @kind other */
+}
+/* Caily — Spacing, radii, shadows
+   Radii in the file are large & soft; cards ~24-30px, controls fully rounded. */
+:root {
+  /* ---- Spacing (8pt base) ---- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  /* ---- Radii ---- */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 20px;   /* small cards / inputs */
+  --radius-xl: 24px;
+  --radius-2xl: 30px;  /* primary cards */
+  --radius-3xl: 40px;  /* large containers */
+  --radius-pill: 999px;
+  --radius-full: 9999px;
+  /* ---- Shadows (warm, soft, no harsh edges) ---- */
+  --shadow-card: 0px 0px 40px 0px rgba(35, 26, 11, 0.12);
+  --shadow-sm: 0px 2px 10px 0px rgba(35, 26, 11, 0.08);
+  --shadow-pop: 0px 8px 30px 0px rgba(35, 26, 11, 0.16);
+  --shadow-float: 0px 12px 40px -6px rgba(17, 18, 20, 0.22);
+  /* ---- Motion ---- */
+  --ease-standard: cubic-bezier(0.22, 0.61, 0.36, 1); /* @kind other */
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);   /* @kind other */
+  --dur-fast: 140ms;  /* @kind other */
+  --dur-base: 220ms;  /* @kind other */
+  --dur-slow: 360ms;  /* @kind other */
+  /* ---- Layout ---- */
+  --app-width: 390px;  /* @kind spacing */
+  --app-pad: 20px;     /* @kind spacing */
+}
+/* Caily Design System — global CSS entry point.
+   Consumers link THIS file. It is a manifest of @imports only. */
+/* Caily — Webfont: Inter (brand typeface).
+   Loaded from Google Fonts CDN. If you need offline binaries, drop the
+   .woff2 files into tokens/ and replace the @import with @font-face rules. */
+/* cyrillic-ext */
+/* cyrillic */
+/* greek-ext */
+/* greek */
+/* vietnamese */
+/* latin-ext */
+/* latin */
+/* cyrillic-ext */
+/* cyrillic */
+/* greek-ext */
+/* greek */
+/* vietnamese */
+/* latin-ext */
+/* latin */
+/* cyrillic-ext */
+/* cyrillic */
+/* greek-ext */
+/* greek */
+/* vietnamese */
+/* latin-ext */
+/* latin */
+/* cyrillic-ext */
+/* cyrillic */
+/* greek-ext */
+/* greek */
+/* vietnamese */
+/* latin-ext */
+/* latin */
+/* cyrillic-ext */
+/* cyrillic */
+/* greek-ext */
+/* greek */
+/* vietnamese */
+/* latin-ext */
+/* latin */
+/* Caily — Color tokens
+   Extracted from "Caily body routine tracker x Atls.fig".
+   Base palette + semantic aliases. */
+:root {
+  /* ---- Base neutrals ---- */
+  --ink: rgb(17, 18, 20);        /* primary text & dark buttons */
+  --black: rgb(0, 0, 0);
+  --white: rgb(255, 255, 255);
+  --gray-50:  rgb(252, 252, 254);
+  --gray-100: rgb(247, 246, 246); /* page / inset surface */
+  --gray-150: rgb(238, 238, 238); /* secondary surface, chips */
+  --gray-200: rgb(222, 222, 222);
+  --gray-300: rgb(217, 217, 217);
+  --gray-400: rgb(174, 174, 178);
+  --gray-500: rgb(156, 153, 161); /* secondary text */
+  --gray-600: rgb(138, 138, 142);
+  --gray-700: rgb(102, 102, 102);
+  /* ---- Brand green ---- */
+  --green-500: rgb(100, 197, 103); /* primary brand green */
+  --green-600: rgb(62, 187, 111);  /* success badge fill */
+  --green-300: rgb(122, 205, 125); /* fiber / soft green */
+  --green-50:  rgb(232, 248, 233);
+  /* ---- Macro nutrients ---- */
+  --macro-protein: rgb(248, 157, 85);  /* orange */
+  --macro-fat:     rgb(247, 207, 70);  /* yellow */
+  --macro-carb:    rgb(155, 128, 104); /* brown  */
+  --macro-fiber:   rgb(122, 205, 125); /* green  */
+  --macro-sugar:   rgb(177, 105, 240); /* purple */
+  /* ---- Accents ---- */
+  --coral: rgb(240, 105, 128);     /* weight chart line */
+  --red-500: rgb(228, 67, 49);     /* destructive / weight markers */
+  --blue-500: rgb(73, 158, 207);   /* info / links */
+  --blue-300: rgb(174, 217, 255);  /* water fill */
+  --blue-50:  rgb(245, 251, 255);  /* water card base */
+  --teal-400: rgb(122, 205, 179);
+  /* ---- Hero gradient (onboarding / marketing) ---- */
+  --hero-green-top: rgb(124, 196, 128);
+  --hero-green-mid: rgb(186, 224, 188);
+  --hero-green-bot: rgb(255, 255, 255);
+  /* ---- Semantic aliases ---- */
+  --text-primary:   var(--ink);
+  --text-secondary: var(--gray-500);
+  --text-tertiary:  var(--gray-400);
+  --text-inverse:   var(--white);
+  --text-link:      var(--blue-500);
+  --text-positive:  var(--green-600);
+  --text-negative:  var(--red-500);
+  --surface-page:    var(--gray-100);
+  --surface-card:    var(--white);
+  --surface-inset:   var(--gray-150);
+  --surface-brand:   var(--ink);
+  --surface-success: var(--green-600);
+  --border-subtle:  rgba(17, 18, 20, 0.08);
+  --border-default: rgba(17, 18, 20, 0.12);
+  --border-strong:  rgba(17, 18, 20, 0.2);
+  --border-focus:   var(--macro-protein);
+  --icon-default:  var(--ink);
+  --icon-muted:    var(--gray-500);
+  --icon-inverse:  var(--white);
+}
+/* Caily — Typography tokens
+   Brand typeface is Inter (the file uses Inter Regular→Bold throughout).
+   Display headings are set very heavy (700/800) and tight. */
+:root {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--font-sans);
+  /* Weights */
+  --fw-regular: 400;   /* @kind font */
+  --fw-medium: 500;    /* @kind font */
+  --fw-semibold: 600;  /* @kind font */
+  --fw-bold: 700;      /* @kind font */
+  --fw-extrabold: 800; /* @kind font */
+  /* Type scale (px) — mobile-app first */
+  --fs-display-xl: 56px; /* marketing hero */
+  --fs-display-lg: 42px; /* screen titles "Weight has updated" */
+  --fs-display-md: 34px;
+  --fs-title-lg: 28px;
+  --fs-title-md: 22px;   /* section heads "Statistics" */
+  --fs-stat: 40px;       /* big numbers "600", "44%" */
+  --fs-body-lg: 18px;
+  --fs-body: 16px;
+  --fs-body-sm: 14px;
+  --fs-caption: 13px;
+  --fs-micro: 11px;
+  /* Line heights */
+  --lh-tight: 1.05;   /* @kind other */
+  --lh-snug: 1.2;     /* @kind other */
+  --lh-normal: 1.4;   /* @kind other */
+  --lh-relaxed: 1.55; /* @kind other */
+  /* Letter spacing */
+  --ls-display: -0.02em; /* @kind other */
+  --ls-tight: -0.01em;   /* @kind other */
+  --ls-normal: 0;        /* @kind other */
+}
+/* Caily — Spacing, radii, shadows
+   Radii in the file are large & soft; cards ~24-30px, controls fully rounded. */
+:root {
+  /* ---- Spacing (8pt base) ---- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  /* ---- Radii ---- */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 20px;   /* small cards / inputs */
+  --radius-xl: 24px;
+  --radius-2xl: 30px;  /* primary cards */
+  --radius-3xl: 40px;  /* large containers */
+  --radius-pill: 999px;
+  --radius-full: 9999px;
+  /* ---- Shadows (warm, soft, no harsh edges) ---- */
+  --shadow-card: 0px 0px 40px 0px rgba(35, 26, 11, 0.12);
+  --shadow-sm: 0px 2px 10px 0px rgba(35, 26, 11, 0.08);
+  --shadow-pop: 0px 8px 30px 0px rgba(35, 26, 11, 0.16);
+  --shadow-float: 0px 12px 40px -6px rgba(17, 18, 20, 0.22);
+  /* ---- Motion ---- */
+  --ease-standard: cubic-bezier(0.22, 0.61, 0.36, 1); /* @kind other */
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);   /* @kind other */
+  --dur-fast: 140ms;  /* @kind other */
+  --dur-base: 220ms;  /* @kind other */
+  --dur-slow: 360ms;  /* @kind other */
+  /* ---- Layout ---- */
+  --app-width: 390px;  /* @kind spacing */
+  --app-pad: 20px;     /* @kind spacing */
+}
+/* Landing page background: the design body is white; restore it so grey
+   (--surface-page) cards keep contrast against the page. */
+.landing-import {
+  background: var(--white);
+  min-height: 100vh;
+}
+
+/* Desktop / mobile design exports toggle */
+.landing-mobile { display: none; }
+@media (max-width: 820px) {
+  .landing-desktop { display: none; }
+  .landing-mobile { display: block; }
+}
+
+/* Anchor scroll offset for the sticky nav */
+.landing-import [id] { scroll-margin-top: 96px; }

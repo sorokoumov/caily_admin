@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+.yarn/
+*.log
+
+# secrets — NEVER commit
+.env
+.env.local
+.env.*.local
+.env.docker
+*.pem
+.stage_token
+
+.DS_Store

@@ -1,0 +1,48 @@
+.invite {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 640px;
+}
+
+.invite__label {
+  color: var(--text-secondary);
+  font-size: var(--fs-body-sm);
+  font-weight: var(--fw-medium);
+  margin-bottom: 12px;
+}
+
+.invite__code {
+  background: var(--surface-inset);
+  border-radius: var(--radius-lg);
+  font-family: var(--font-sans);
+  font-size: var(--fs-display-md);
+  font-weight: var(--fw-extrabold);
+  letter-spacing: 0.12em;
+  padding: 18px 24px;
+  text-align: center;
+}
+
+.invite__hint {
+  color: var(--text-secondary);
+  font-size: var(--fs-body-sm);
+  line-height: var(--lh-normal);
+  margin: 16px 0 20px;
+}
+
+.invite__actions {
+  display: flex;
+  gap: 12px;
+}
+
+.invite__steps {
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-left: 20px;
+}
+
+.invite__steps li {
+  font-size: var(--fs-body-sm);
+}

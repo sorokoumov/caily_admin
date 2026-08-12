@@ -1,0 +1,29 @@
+{
+  "kind": "collectionType",
+  "collectionName": "water_records",
+  "info": {
+    "singularName": "water-record",
+    "pluralName": "water-records",
+    "displayName": "waterRecord"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "volume": {
+      "type": "integer",
+      "required": true,
+      "min": 0
+    },
+    "date": {
+      "type": "datetime"
+    },
+    "profile": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::profile.profile",
+      "inversedBy": "water_records"
+    }
+  }
+}

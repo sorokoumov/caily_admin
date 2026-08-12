@@ -1,0 +1,34 @@
+{
+  "kind": "collectionType",
+  "collectionName": "weight_records",
+  "info": {
+    "singularName": "weight-record",
+    "pluralName": "weight-records",
+    "displayName": "weightRecord"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "value": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "unit": {
+      "type": "enumeration",
+      "required": true,
+      "enum": ["kg", "lb"]
+    },
+    "date": {
+      "type": "datetime"
+    },
+    "profile": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::profile.profile",
+      "inversedBy": "weight_records"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "kind": "collectionType",
+  "collectionName": "experts",
+  "info": {
+    "singularName": "expert",
+    "pluralName": "experts",
+    "displayName": "expert"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "displayName": {
+      "type": "string"
+    },
+    "kratosIdentityId": {
+      "type": "string",
+      "unique": true,
+      "private": true
+    },
+    "inviteCode": {
+      "type": "string",
+      "unique": true,
+      "maxLength": 12
+    },
+    "referralCode": {
+      "type": "string",
+      "unique": true,
+      "maxLength": 12
+    },
+    "partnerBalanceMinor": {
+      "type": "integer",
+      "default": 0,
+      "min": 0
+    },
+    "profiles": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::profile.profile",
+      "mappedBy": "expert"
+    }
+  }
+}

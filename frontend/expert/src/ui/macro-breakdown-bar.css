@@ -1,0 +1,35 @@
+.mbar {
+  align-items: center;
+  display: flex;
+  gap: 4px;
+  height: 12px;
+  width: 100%;
+}
+
+.mbar__seg {
+  border-radius: var(--radius-pill);
+  height: 100%;
+  min-width: 4px;
+}
+
+/* Carbohydrate container — holds the sugar/fiber sub-segments, with the plain
+   carb colour showing through as the "complex carbs" remainder. */
+.mbar__carb {
+  align-items: center;
+  background: var(--macro-carb);
+  border: 1.5px solid var(--macro-carb);
+  border-radius: var(--radius-pill);
+  box-sizing: border-box;
+  display: flex;
+  gap: 3px;
+  height: 100%;
+  min-width: 10px;
+  overflow: hidden;
+  padding: 0 2px;
+}
+
+.mbar__sub {
+  border-radius: var(--radius-pill);
+  height: 6px;
+  min-width: 3px;
+}

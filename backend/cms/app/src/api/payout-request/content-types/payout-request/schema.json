@@ -1,0 +1,39 @@
+{
+  "kind": "collectionType",
+  "collectionName": "payout_requests",
+  "info": {
+    "singularName": "payout-request",
+    "pluralName": "payout-requests",
+    "displayName": "payoutRequest"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "expert": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::expert.expert"
+    },
+    "amountMinor": {
+      "type": "integer",
+      "required": true,
+      "min": 1
+    },
+    "details": {
+      "type": "string",
+      "required": true
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": ["pending", "approved", "rejected", "paid"],
+      "default": "pending",
+      "required": true
+    },
+    "adminNotes": {
+      "type": "text",
+      "private": true
+    }
+  }
+}

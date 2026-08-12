@@ -1,0 +1,42 @@
+{
+  "kind": "collectionType",
+  "collectionName": "activity_records",
+  "info": {
+    "singularName": "activity-record",
+    "pluralName": "activity-records",
+    "displayName": "activityRecord"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    },
+    "date": {
+      "type": "datetime"
+    },
+    "duration": {
+      "type": "integer",
+      "min": 0
+    },
+    "distance": {
+      "type": "decimal"
+    },
+    "profile": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::profile.profile",
+      "inversedBy": "activity_records"
+    },
+    "calories": {
+      "type": "integer",
+      "min": 0
+    },
+    "water_loss_ml": {
+      "type": "integer",
+      "min": 0
+    }
+  }
+}

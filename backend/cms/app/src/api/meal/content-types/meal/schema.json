@@ -1,0 +1,64 @@
+{
+  "kind": "collectionType",
+  "collectionName": "meals",
+  "info": {
+    "singularName": "meal",
+    "pluralName": "meals",
+    "displayName": "meal"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    },
+    "macro": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::macro.macro"
+    },
+    "date": {
+      "type": "datetime"
+    },
+    "weight": {
+      "type": "decimal",
+      "min": 0
+    },
+    "weight_oz": {
+      "type": "decimal",
+      "min": 0
+    },
+    "cooking_method": {
+      "type": "string"
+    },
+    "satiety_hours": {
+      "type": "decimal",
+      "min": 0
+    },
+    "health_score": {
+      "type": "decimal",
+      "min": 0,
+      "max": 10
+    },
+    "ingredients_detected": {
+      "type": "json"
+    },
+    "time_of_day": {
+      "type": "string"
+    },
+    "location": {
+      "type": "string"
+    },
+    "confidence": {
+      "type": "json"
+    },
+    "profile": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::profile.profile",
+      "inversedBy": "meals"
+    }
+  }
+}

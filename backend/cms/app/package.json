@@ -1,0 +1,56 @@
+{
+  "name": "@cms/app-entrypoint",
+  "version": "0.0.1",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build": "strapi build",
+    "console": "strapi console",
+    "deploy": "strapi deploy",
+    "dev": "strapi develop",
+    "develop": "strapi develop",
+    "prepack": "yarn build",
+    "seed:expert": "node scripts/seed-expert-demo.js",
+    "start": "strapi start",
+    "start-image": "strapi start",
+    "strapi": "strapi",
+    "test": "vitest run --environment node --globals",
+    "test:watch": "vitest --environment node --globals",
+    "upgrade": "npx @strapi/upgrade latest",
+    "upgrade:dry": "npx @strapi/upgrade latest --dry"
+  },
+  "dependencies": {
+    "@strapi/admin": "5.33.0",
+    "@strapi/logger": "5.33.0",
+    "@strapi/plugin-cloud": "5.33.0",
+    "@strapi/plugin-graphql": "5.33.0",
+    "@strapi/plugin-users-permissions": "5.33.0",
+    "@strapi/provider-upload-aws-s3": "5.33.0",
+    "@strapi/strapi": "5.33.0",
+    "@strapi/types": "5.33.0",
+    "aws-s3": "2.0.5",
+    "knex": "3.0.1",
+    "openai": "6.33.0",
+    "pg": "8.8.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.30.3",
+    "styled-components": "6.1.19"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.3",
+    "@types/react": "18.3.23",
+    "@types/react-dom": "18.3.7",
+    "typescript": "5.5.4",
+    "vitest": "3.2.4"
+  },
+  "linterIgnorePatterns": [
+    ".strapi",
+    ".strapi/**"
+  ],
+  "strapi": {
+    "uuid": "8d2d0b06-8e47-4788-af80-fdee94589087",
+    "installId": "7833f743741269d3ec4d0eedcd8fe9915768d3cfd4f61249ae0d6aa9cfb3d3f5"
+  },
+  "typecheckSkipLibCheck": true
+}
